@@ -46,8 +46,8 @@ footer { text-align: center; font-size: 0.875rem; color:var(--color-text-transpa
 
 iframe#show-calendar { border-width: 0; border-radius:0.5rem; width:100%; height:500px; filter:invert(1) hue-rotate(180deg); }
 
-.videos-container { display:flex; gap:1.5rem; flex-wrap:wrap }
-.videos-container iframe { width:auto; height:66vh; max-height:600px; }
+.videos-container { display:grid; grid-template-columns: repeat(3, 1fr); gap:1.5rem; }
+.videos-container iframe { width:100%; height:66vh; max-height:600px; border:none; border-radius:0.5rem; }
 
 
 @media (max-width: 1000px) {
@@ -63,6 +63,8 @@ iframe#show-calendar { border-width: 0; border-radius:0.5rem; width:100%; height
   .section-header { padding:0; text-align: center; display:flex; align-items:center; gap:1rem }
   .section-header:before,
   .section-header:after { content: ''; display: block; width: 100%; border-top: 1px solid var(--color-text-transparent); }
+
+  .videos-container { grid-template-columns: repeat(1, 1fr); }
 }
 
 @media (max-width: 600px) {
@@ -70,6 +72,4 @@ iframe#show-calendar { border-width: 0; border-radius:0.5rem; width:100%; height
     --body-padding: 1.5rem 1rem;
   }
   header nav .char-break { display:none }
-
-  .videos-container { flex-direction: column; justify-content: center; }
 }
