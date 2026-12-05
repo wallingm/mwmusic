@@ -15,3 +15,8 @@ if (contactLinkElem) {
     }
   });
 }
+
+const cardContactEmailElem = document.getElementById("contact-email");
+if (cardContactEmailElem) {
+  cardContactEmailElem.textContent = contactEmailAddress;
+}
