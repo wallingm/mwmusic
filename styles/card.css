@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+
+body { margin: 0; display: flex; align-items: center; justify-content: center; gap:0.5in; width: 100vw; height: 100vh; background: #eee; font-family: "Figtree", sans-serif; font-optical-sizing: auto; }
+
+.card { width: 2in; height: 3.5in; padding: 0.24in 0.16in; background: #121212; color: white; display: flex; flex-direction: column; justify-content: space-between; }
+
+section.album-art-container { display: flex; align-items: center; justify-content: center; padding-left: 8px; padding-right: 8px; }
+
+/* Album artwork */
+.album-art { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; box-shadow: 0 3px 14px rgb(116 116 116 / 22%); }
+
+/* Track information */
+.track-info { text-align: center; }
+.track-title { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+.track-artist { font-size: 14px; color: #b3b3b3; }
+
+/* Progress bar */
+.progress-container { margin-bottom: 4px; }
+.progress-bar { width: 100%; height: 3px; background: #535353; border-radius: 10px; overflow: hidden; margin-bottom: 4px; }
+.progress { width: 32%; height: 100%; background: #b3b3b3; border-radius: 10px; }
+.time { display: flex; justify-content: space-between; font-size: 8px; color: #b3b3b3; }
+
+/* Bottom actions */
+.actions { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding: 0 4px; color: #b3b3b3; }
+.actions i { font-size: 14px; }
+.actions i:first-of-type, .actions i:last-of-type { font-size: 12px; }
+.actions .play { font-size: 28px; color: white; }
+
+/* Card contact grid */
+.contact-grid { display: flex; flex-direction: column; gap: 12px; }
+.contact-details { display: flex; flex-direction: column; gap: 3px; }
+.contact-title { display:flex; align-items:center; gap: 8px; font-size: 10px; font-weight: 500; color: #999999; text-transform: uppercase; letter-spacing: 0.5px; }
+.contact-title i { display:none; color: #b3b3b3; }
+.contact-desc { font-size: 14px; font-weight:600; overflow-wrap: anywhere; }
