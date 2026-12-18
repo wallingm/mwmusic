@@ -12,7 +12,7 @@
 *, :after, :before { box-sizing: border-box; }
 
 body { padding:var(--body-padding); display: flex; flex-direction: column; min-height: 100vh; margin: 0; font-family: "Figtree", sans-serif; font-optical-sizing: auto; background-color: var(--color-background-primary); color: var(--color-text-primary); line-height: 1.6; }
-body .main-bg { position: fixed; background-image: url("./assets/background.png"); background-size: cover; background-position: center; background-repeat: no-repeat; filter: blur(4px); inset: 0; z-index: -1; }
+body .main-bg { position: fixed; background-image: url("../assets/background.png"); background-size: cover; background-position: center; background-repeat: no-repeat; filter: blur(4px); inset: 0; z-index: -1; }
 body .main-bg:after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, #00000080, #000); z-index: -1; }
 
 h1 { font-size: 3rem; }
